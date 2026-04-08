@@ -1,0 +1,483 @@
+/* ===== HOME PAGE ===== */
+
+nav{
+    position:absolute;
+    top:0;
+    right:0;
+    width:100%;
+    padding:25px 80px;
+    display:flex;
+    justify-content:flex-end;
+    z-index:10
+}
+
+.nav-links{
+    display:flex;
+    gap:30px
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:500
+}
+
+/* HERO */
+
+/* ===== ORIGINAL HOME HERO ===== */
+
+.hero {
+    height: 100vh;
+    background: url("images/kmc1.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    margin: 15px 0 30px;
+    font-size: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.hero-btn {
+    padding: 14px 40px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    background: #00e0ff;
+    color: black;
+    transition: 0.3s;
+}
+
+.hero-btn.secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.hero-btn:hover {
+    transform: scale(1.08);
+}
+/* NAV */
+
+nav{
+position:absolute;
+top:0;
+right:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:flex-end;
+z-index:10
+}
+
+.nav-links{display:flex;gap:12px}
+.nav-links a{text-decoration:none;color:white;font-weight:500;margin-left: 10px;}
+
+.light-page .nav-links a{color:black}
+
+
+/* EXPLORE */
+
+.explore-section{
+min-height:100vh;
+padding:120px 8%;
+position:relative;
+text-align:center
+}
+
+.explore-section::after{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(255,255,255,.65)
+}
+
+.explore-section>*{position:relative;z-index:2}
+
+.attractions-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+max-width:1200px;
+margin:auto
+}
+
+.attraction-card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.3s
+}
+
+.attraction-card:hover{transform:scale(1.05)}
+
+/* ===== EXPLORE ATTRACTION CARD FIX ===== */
+
+.attraction-card img{
+    width:100%;
+    height:180px;          /* smaller height */
+    object-fit:cover;     /* neat crop */
+    display:block;
+}
+
+/* attraction title box */
+
+.attraction-card h3{
+    padding:8px 10px;     /* reduce white area */
+    font-size:15px;      /* smaller text */
+    text-align:center;
+    margin:0;
+}
+.attraction-card{
+    border-radius:12px;
+}
+
+/* PREVIEW BELOW GRID */
+
+/* ===== EXPLORE PREVIEW GLASS STYLE ===== */
+
+/* ===== LIGHT GLASS BIG PREVIEW BOX ===== */
+
+.preview-box{
+    width:100%;
+    max-width:1000px;        /* BIG like before */
+    margin:70px auto 0;
+    padding:45px;
+
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.55);   /* light glass */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:0 25px 50px rgba(0,0,0,0.25);
+}https://komaticheruvu.netlify.app/
+.preview-box h2,.preview-box p{text-align:center}
+
+/* GALLERY */
+
+#detail-gallery{
+margin-top:25px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap
+}
+
+#detail-gallery img{
+width:220px;
+height:150px;
+object-fit:cover;
+border-radius:12px
+}
+
+/* BOOK NOW */
+
+/* ===== BOOK NOW BACKGROUND IMAGE ===== */
+
+.step-booking{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+
+    /* background image */
+    background: url("images/ruby4.jpg") center/cover no-repeat;
+}
+
+/* light overlay (so form is clear) */
+
+.step-booking::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background: rgba(255,255,255,0.6);
+}
+
+/* bring card above overlay */
+
+.step-card{
+    position:relative;
+    z-index:2;
+}
+
+/* BOOKINGS */
+
+.booking-section{
+min-height:100vh;
+padding:120px 8%;
+position:relative;
+text-align:center
+}
+
+.booking-section::after{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(255,255,255,.85)
+}
+
+.booking-section>*{position:relative;z-index:2}
+
+.booking-section .preview-box{
+max-width:500px;
+margin:25px auto
+}
+.hero {
+    height: 100vh;
+    background: url("images/kmc1.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 54px;
+    letter-spacing: 2px;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+.explore-section {
+    min-height: 100vh;
+    background: url("images/kmc.jpg") center/cover no-repeat;
+    padding: 120px 8%;
+    position: relative;
+}
+
+.explore-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.65);
+}
+
+.explore-section > * {
+    position: relative;
+    z-index: 2;
+}
+.booking-section {
+    min-height: 100vh;
+    background: url("images/kmc6.jpg") center/cover no-repeat;
+    padding: 120px 8%;
+    position: relative;
+}
+
+.booking-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.85);
+}
+
+.booking-section > * {
+    position: relative;
+    z-index: 2;
+}
+/* ===== BOOK NOW ALIGNMENT FIX ===== */
+
+.step-booking{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.step-card{
+background:white;
+padding:45px;
+border-radius:20px;
+width:420px;
+display:flex;
+flex-direction:column;
+gap:15px;
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+.step-card input{
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+/* addons layout */
+
+.addons{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:10px;
+}
+
+.addons label{
+font-size:14px;
+}
+
+/* buttons */
+
+.step-card button{
+padding:12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.pay-btn{
+background:green;
+color:white;
+}
+/* BOOKINGS BOX STYLE */
+
+.booking-card{
+    background:white;
+    max-width:500px;
+    margin:20px auto;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:left;
+}
+
+.booking-card h3{
+    margin-bottom:10px;
+}
+/* ===== BIGGER EXPLORE CARD IMAGES ===== */
+
+.attraction-card img{
+    width:100%;
+    height:240px;          /* was small — now bigger */
+    object-fit:cover;
+    border-radius:12px 12px 0 0;
+}
+
+/* Smaller title area (so image feels larger) */
+
+.attraction-card h3{
+    padding:6px 10px;
+    font-size:14px;
+    text-align:center;
+    margin:0;
+}
+
+/* ===== BIGGER CLICKED GALLERY IMAGES ===== */
+
+#detail-gallery img{
+    width:300px;          /* bigger preview */
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:.3s;
+}
+
+/* small hover polish */
+
+#detail-gallery img:hover{
+    transform:scale(1.05);
+}
+/* ================= TOP RIGHT NAV BUTTONS ================= */
+
+.nav-links a{
+    font-size:20px;                 /* bigger text */
+    padding:8px 16px;
+    border-radius:20px;
+    transition:0.3s ease;
+    display:inline-block;
+    
+}
+
+/* zoom on hover */
+
+.nav-links a:hover{
+    transform:scale(1.15);
+}
+
+/* ================= HERO BUTTON ZOOM ================= */
+
+.hero-btn{
+    transition:.3s ease;
+}
+
+.hero-btn:hover{
+    transform:scale(1.15);
+}
+
+/* ================= PAY & CONFIRM ZOOM ================= */
+
+.pay-btn{
+    transition:.3s ease;
+}
+
+.pay-btn:hover{
+    transform:scale(1.12);
+}
+
+/* ================= OPTIONAL: BOOK NOW CARD BUTTONS ================= */
+
+.step-card button{
+    transition:.3s ease;
+}
+
+.step-card button:hover{
+    transform:scale(1.1);
+}
+/* ===== Book Now navbar color ===== */
+
+.booknow .nav-links a{
+    color: black;
+}
+
+.booknow .nav-links a:hover{
+    color:#333;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book Now</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="booknow">
+
+<nav>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="bookings.html">Bookings</a>
+    </div>
+</nav>
+
+<section class="step-booking">
+
+<div class="step-card">
+
+<h2>Book Your Visit</h2>
+
+<input id="adults" type="number" placeholder="Adults" min="0" oninput="calculateBill()">
+<input id="children" type="number" placeholder="Children" min="0" oninput="calculateBill()">
+
+<div class="addons">
+<label><input type="checkbox" value="bridge" onchange="calculateBill()"> Lake View Bridge</label>
+<label><input type="checkbox" value="glow" onchange="calculateBill()"> Glow Garden</label>
+<label><input type="checkbox" value="dino" onchange="calculateBill()"> Dinosaur Park</label>
+<label><input type="checkbox" value="fountain" onchange="calculateBill()"> Musical Fountain</label>
+<label><input type="checkbox" value="boating" onchange="calculateBill()"> Boating</label>
+<label><input type="checkbox" value="ruby" onchange="calculateBill()"> Ruby Necklace Road</label>
+</div>
+
+<h3>Total ₹ <span id="totalAmount">0</span></h3>
+
+<button class="pay-btn" onclick="payNow()">Pay & Confirm</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
